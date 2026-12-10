@@ -1,0 +1,228 @@
+# LINKNOVA PROPRIETARY SOFTWARE LICENSE
+
+**License version: 1.0**
+
+Copyright © 2026 LinkNova app
+
+All Rights Reserved.
+
+## 1. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+LinkNova, including its original source code, object code, documentation, graphical assets, and other original materials (the "Software"), is proprietary software.
+
+All intellectual property rights in the original components of the Software are reserved by LinkNova app (the "Owner") or their respective lawful rights holders.
+
+The Software is protected under applicable national and international intellectual property legislation, including, where applicable:
+
+- The Berne Convention for the Protection of Literary and Artistic Works.
+- The WIPO Copyright Treaty, particularly Article 4.
+- The TRIPS Agreement, particularly Articles 9 and 10.
+- Directive 2009/24/EC on the legal protection of computer programs.
+- Directive 2001/29/EC on copyright and related rights in the information society.
+- Directive 2004/48/EC on the enforcement of intellectual property rights.
+- Directive (EU) 2016/943 on the protection of trade secrets.
+- Spanish Royal Legislative Decree 1/1996 of 12 April, approving the consolidated Intellectual Property Law.
+
+No ownership rights are transferred to the user through the download, installation, or use of the Software.
+
+## 2. LIMITED LICENSE GRANT
+
+Subject to compliance with these terms and applicable mandatory law, the Owner grants the user a limited, non-exclusive, non-transferable license to download, install, and execute officially distributed binary versions on the user’s own devices of the Software for personal, non-commercial purposes.
+
+No authorization is granted to access, reproduce, distribute, or exploit proprietary source code except where expressly authorized by the Owner or permitted by mandatory law.
+
+## 3. RESTRICTIONS
+
+Except where expressly permitted by the Owner, applicable third-party licenses, or mandatory legislation, users must not:
+
+a) Reproduce (other than as authorized under Section 2) or distribute the Software or substantial portions of its protected components.
+
+b) Modify, adapt, translate, or create unauthorized derivative works based on protected components of the Software.
+
+c) Reverse engineer, decompile, or disassemble proprietary components for unauthorized purposes.
+
+d) Sell, sublicense, rent, redistribute, or commercially exploit the Software.
+
+e) Remove, alter, or conceal copyright notices, trademarks, attribution notices, or other proprietary identifiers unlawfully.
+
+f) Extract or incorporate protected proprietary code into other products without authorization.
+
+g) Misrepresent the origin, authorship, ownership, or official status of modified or redistributed versions.
+
+h) Circumvent software licensing restrictions or technological protection measures unlawfully.
+
+## 4. MANDATORY STATUTORY EXCEPTIONS
+
+Nothing in this license shall restrict rights that cannot lawfully be excluded or limited by contract.
+
+Such rights may include, where applicable and subject to statutory conditions:
+
+- Necessary backup copies.
+- Observation, study, and testing of program functionality.
+- Decompilation strictly necessary for lawful interoperability.
+- Other mandatory exceptions recognized by applicable legislation.
+
+This section shall be interpreted consistently with Articles 5, 6, and 8 of Directive 2009/24/EC and Article 100 of the Spanish Intellectual Property Law.
+
+Nothing in this license claims copyright protection over abstract ideas, general methods, mathematical concepts, or functionalities that are not independently protected by law.
+
+## 5. THIRD-PARTY SOFTWARE AND COMPONENTS
+
+The Software may incorporate libraries, frameworks, dependencies, and other components owned by independent third parties.
+
+Such components remain subject to their respective licenses.
+
+Nothing in this proprietary license overrides permissions, obligations, attribution requirements, or other rights granted by applicable third-party licenses.
+
+Relevant third-party notices shall be included in the applicable distribution documentation.
+
+## 6. INDEPENDENT THIRD-PARTY CONTENT
+
+The Software is designed as a general-purpose technological tool capable of interpreting compatible codes and accessing resources supplied independently by users or third parties.
+
+Where resources are provided exclusively by independent parties, the Owner does not claim ownership of, endorse, publish, or authorize those resources merely because they are technically compatible with the Software.
+
+The availability of a compatible code does not constitute authorization to access, reproduce, distribute, or otherwise exploit its associated content.
+
+Users are responsible for ensuring that their use of external resources complies with applicable law and that they possess any necessary authorizations.
+
+The Owner does not guarantee the legality, authenticity, availability, accuracy, security, or technical compatibility of independently supplied resources.
+
+## 7. THIRD-PARTY NOTIFICATIONS, PROPORTIONALITY AND LEGAL COMPLIANCE
+
+The Owner does not voluntarily undertake a general obligation to monitor, investigate, classify or continuously verify all independently supplied codes, external resources or user activities. Where applicable, Article 8 of Regulation (EU) 2022/2065 (Digital Services Act) shall apply.
+
+The Owner shall assess sufficiently substantiated notices and act diligently as required by applicable law, taking into account the actual nature of the Software and associated services, the Owner's ability to intervene and the circumstances of each case. Notices should identify the specific code or resource, its electronic location where relevant, the grounds for the allegation, contact details where required, and information reasonably necessary to assess the claim. Proof of authority to act may be requested where relevant. Statutory notification requirements and exceptions shall prevail.
+
+Notices may be submitted through the official project contact channel or another legally appropriate mechanism. Confidential information should not be posted in public issue trackers. The Owner shall provide any acknowledgment, decision or other notification required by applicable law. Requests for additional information shall not delay action where the law requires it.
+
+Receipt of a notice does not by itself constitute an admission of infringement or liability, or acceptance of a voluntary development contract.
+
+Requested or imposed measures shall be assessed, as applicable, according to effectiveness, necessity, proportionality, non-discrimination, technical feasibility, the impact on lawful uses and protection against abuse. Relevant authorities include:
+
+- Charter of Fundamental Rights of the European Union, Articles 11, 16, 17(2) and 51.
+- Directive 2004/48/EC, Article 3.
+- Regulation (EU) 2022/2065, Articles 8, 9 and 16, where applicable to the nature of the service.
+- Spanish Royal Legislative Decree 1/1996, Articles 138, 139 and 141.
+- Spanish Law 34/2002, Article 17, where applicable.
+- CJEU judgments C-70/10 (Scarlet Extended), C-360/10 (SABAM v Netlog) and C-314/12 (UPC Telekabel Wien).
+
+These authorities do not establish an unconditional exemption from specific lawful measures or an automatic right to reimbursement. The Owner shall comply with mandatory legal obligations and binding orders of competent authorities.
+
+## 8. INDEPENDENT DEVELOPMENT, PROFESSIONAL SERVICES AND ECONOMIC RESOURCES
+
+### 8.1. Scope of free distribution
+
+Free distribution does not constitute a contractual undertaking to provide complimentary professional engineering, custom development, monitoring, additional infrastructure or ongoing operational services requested by independent third parties, beyond applicable contractual and statutory obligations.
+
+### 8.2. Voluntary developments
+
+Requests for non-mandatory modifications, customized filtering or blocking systems, additional processing capacity, infrastructure expansion, integrations or ongoing technical services may be accepted or declined by the Owner, subject to mandatory law. Acceptance may require a separate written agreement.
+
+### 8.3. Economic and operational costs
+
+A quotation for voluntary services may include technical analysis, planning, engineering and programming; infrastructure acquisition, expansion or migration; third-party service and licensing fees; testing, deployment and documentation; recurring maintenance, verification, support and future adaptations; and associated administrative and operational costs.
+
+### 8.4. Funding and payment
+
+The Owner may provide a written quotation specifying scope, initial and recurring costs, implementation requirements and payment terms. Commencement and continuation of voluntary services may be conditional on acceptance, advance payment or other agreed funding arrangements. Without an agreement, no contractual obligation to deliver those voluntary services arises. Additional work or recurring expenses shall be governed by the agreed terms.
+
+### 8.5. Proportionality and reservation of rights
+
+The Owner reserves the right to seek lawful review of measures that are unnecessary, disproportionate or technically unreasonable, including their scope, feasibility, impact on lawful uses and economic burden. Where available under applicable law, the Owner may request clarification, alternative measures, modification, judicial review or a determination or allocation of costs.
+
+### 8.6. Mandatory actions
+
+No payment requirement shall delay, prevent or condition compliance with a mandatory legal obligation, legally required notification procedure or binding judicial or administrative order. No third party incurs a contractual payment obligation merely by submitting a legal notification. Any challenge shall not suspend compliance unless a competent authority or applicable law permits it.
+
+## 9. PROHIBITED UNLAWFUL USE
+
+The Software must not be used to knowingly infringe intellectual property rights, unlawfully circumvent technological protection measures, obtain unauthorized access to protected resources, or engage in other unlawful activities.
+
+The Owner does not grant authorization to access any third-party protected content.
+
+## 10. DISCLAIMER OF WARRANTIES
+
+To the maximum extent permitted by applicable law, the Software is provided on an "AS IS" and "AS AVAILABLE" basis without voluntary warranties of uninterrupted operation, compatibility, availability, or fitness for a specific purpose.
+
+No provision of this license excludes statutory guarantees or mandatory consumer rights applicable to the user.
+
+## 11. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the Owner shall not be liable for losses attributable exclusively to independently operated third-party services, unlawful third-party conduct, or unauthorized modifications of the Software, except where liability is legally established.
+
+Nothing in this license excludes or limits liability that cannot lawfully be excluded or limited, including liability arising from fraudulent or intentional misconduct and other mandatory statutory grounds.
+
+## 12. TERMINATION
+
+Subject to applicable law, the Owner may terminate the license following a material breach of these terms.
+
+Where legally required or appropriate, the user shall be given notice and a reasonable opportunity to remedy a remediable breach.
+
+Upon lawful termination, the user must discontinue unauthorized use of the Software and remove copies whose continued possession or use is not otherwise legally authorized.
+
+Termination shall not affect mandatory statutory rights or previously accrued legal claims.
+
+## 13. COMMERCIALIZATION AND FUTURE VERSIONS
+
+The Owner reserves the right to develop, discontinue, commercialize, or introduce separately licensed versions of the Software.
+
+Future versions may include paid functionality, subscriptions, premium services, or revised licensing conditions.
+
+Material contractual changes shall be communicated and accepted where required by applicable legislation.
+
+No retroactive payment obligation shall arise solely from the publication of a revised license.
+
+Existing contractual rights and mandatory consumer protections shall remain unaffected.
+
+Where applicable, modifications shall comply with Directive (EU) 2019/770, including Article 19, and Spanish Royal Legislative Decree 1/2007, including Articles 126 and 126 bis. No paid subscription or charge shall be imposed solely by continued use without legally sufficient consent.
+
+## 14. GOVERNING LAW AND JURISDICTION
+
+Where the Owner is legally established in Spain, this license shall be governed by Spanish law, without prejudice to applicable European Union legislation, international treaties, and mandatory legal protections available to the user.
+
+Disputes shall be submitted to the courts having jurisdiction under applicable law.
+
+Where relevant, Regulation (EC) No 593/2008 and Regulation (EU) No 1215/2012 shall apply.
+
+Nothing in this section deprives consumers of mandatory protections or competent courts available under applicable legislation.
+
+## 15. ENFORCEMENT OF INTELLECTUAL PROPERTY RIGHTS
+
+The Owner reserves the right to pursue lawful remedies against infringement of proprietary rights, including injunctions, cessation orders, damages, and other remedies recognized by applicable legislation.
+
+Such remedies may include those available under Directive 2004/48/EC and Articles 138 to 141 of the Spanish Intellectual Property Law.
+
+## 16. SEVERABILITY
+
+If any provision of this license is determined to be invalid, unlawful, or unenforceable, that provision shall be ineffective to the extent required by applicable law.
+
+The remaining provisions shall continue to apply insofar as legally permissible.
+
+## 17. ACCEPTANCE AND ENTIRE AGREEMENT
+
+These terms govern the authorized use of the Software.
+
+The applicable version shall be made available before acceptance. Acceptance shall be obtained through an appropriate mechanism where required by applicable law. Publication of a revised license alone does not establish acceptance of material contractual changes.
+
+This license does not override mandatory legislation, statutory rights, or applicable third-party licenses.
+
+## 18. OFFICIAL PROJECT AND CONTACT
+
+Official project repository:
+
+https://github.com/LinkNovaApp/linknova-releases
+
+Licensing inquiries and project communications:
+
+@LinkNovaApp on GitHub
+
+## 19. OPERATIONAL INDEPENDENCE AND FREEDOM OF DEVELOPMENT
+
+Subject to existing contractual commitments and mandatory legislation, the Owner retains discretion over architecture, development priorities, infrastructure, operational resources, distribution and future evolution of the Software.
+
+Free availability does not imply an unlimited commitment to maintain, expand, finance or redesign infrastructure for independent third parties. No third party acquires solely by the existence of the Software a contractual right to demand new functionality or additional professional services.
+
+The Owner may establish separate commercial arrangements for voluntary services. This provision preserves mandatory consumer protections and binding legal obligations and shall be interpreted, where applicable, consistently with the principles of proportionality and freedom to conduct a business under Article 16 of the Charter of Fundamental Rights of the European Union.
+
+Last updated: December 10, 2026.
