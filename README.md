@@ -1,10 +1,10 @@
 # LinkNova - Lector de Códigos MyLinkPaste
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/LinkNovaApp/linknova-releases?label=Versión" alt="Version">
-  <img src="https://img.shields.io/github/downloads/LinkNovaApp/linknova-releases/total?label=Descargas" alt="Downloads">
-  <img src="https://img.shields.io/badge/Android-5.0%2B-green" alt="Android">
-  <img src="https://img.shields.io/badge/Licencia-Privada-red" alt="License">
+  <img src="https://img.shields.io/github/v/release/LinkNovaApp/linknova-releases?label=Versión" alt="Versión publicada">
+  <img src="https://img.shields.io/github/downloads/LinkNovaApp/linknova-releases/total?label=Descargas" alt="Descargas">
+  <img src="https://img.shields.io/badge/Android-7.0%2B-green" alt="Android 7.0 o posterior">
+  <img src="https://img.shields.io/badge/Licencia-Privada-red" alt="Licencia">
 </p>
 
 LinkNova es una aplicación de propósito general para Android y Android TV destinada a la lectura, interpretación, organización y gestión de códigos MyLinkPaste generados por terceros independientes.
@@ -15,12 +15,12 @@ Estos códigos pueden contener referencias a páginas web, documentos, recursos 
 
 ## 📥 Descarga
 
-### Última Versión
+### Última versión
 
-**[⬇️ Descargar LinkNova (Latest Release)](https://github.com/LinkNovaApp/linknova-releases/releases/latest)**
+**[⬇️ Descargar la última versión de LinkNova](https://github.com/LinkNovaApp/linknova-releases/releases/latest)**
 
 **Requisitos:**
-- Android 5.0 (Lollipop) o superior
+- Android 7.0 (nivel de API 24) o superior
 - 60 MB de espacio libre
 - Conexión a internet
 
@@ -28,21 +28,21 @@ Estos códigos pueden contener referencias a páginas web, documentos, recursos 
 
 ## ✨ Características
 
-### 🎯 Funcionalidad Principal
+### 🎯 Funcionalidad principal
 - Lector de códigos MyLinkPaste
 - Organización por categorías y favoritos
-- Historial de códigos cargados
+- Historial de enlaces abiertos
 - Compatible con distintos tipos de enlaces, según el dispositivo y las aplicaciones disponibles
 
 ### 📺 Optimizado para TV
 - Interfaz adaptada para Android TV
-- Navegación con control remoto (D-pad)
-- Modo cine / Visualización optimizada
-- Soporte para TV boxes
+- Navegación con mando a distancia
+- Listas y botones adaptados a pantallas grandes
+- Compatible con dispositivos de televisión Android
 
 ### 🎨 Personalización
 - Tema oscuro / claro / AMOLED
-- Interfaz Material Design 3
+- Interfaz Material 3
 - Localización español / inglés
 - Configuración avanzada
 
@@ -50,21 +50,20 @@ Estos códigos pueden contener referencias a páginas web, documentos, recursos 
 - Búsqueda de nuevas versiones desde Ajustes
 - Descarga de actualizaciones e instalación mediante confirmación del usuario cuando corresponda
 - Verificación SHA-256 de seguridad
-- Changelog integrado
+- Notas de versión integradas
 
 ---
 
 ## 🚀 Instalación
 
-### Primera Instalación
+### Primera instalación
 
 1. **Descargar APK**
-   - Ir a [Releases](https://github.com/LinkNovaApp/linknova-releases/releases/latest)
+   - Ir a [publicaciones](https://github.com/LinkNovaApp/linknova-releases/releases/latest)
    - Descargar `LinkNova-universal-vX.Y.Z.apk`
 
 2. **Habilitar instalación de fuentes desconocidas**
-   - Android: Settings → Security → Unknown sources
-   - Android 8+: Settings → Apps → Install unknown apps → (tu navegador) → Allow
+   - En los ajustes de Android, permite la instalación desde la aplicación con la que abriste el APK.
 
 3. **Instalar APK**
    - Abrir archivo descargado
@@ -75,17 +74,17 @@ Estos códigos pueden contener referencias a páginas web, documentos, recursos 
 
 ### Actualización
 
-1. Abre **Ajustes → Buscar actualizaciones**.
-2. Si hay una versión compatible, revisa las novedades y pulsa **Descargar e instalar**.
-3. Confirma la instalación de Android. Si Android solicita permiso, concédelo y vuelve a intentar la actualización desde Ajustes.
+1. LinkNova consulta las versiones al abrirse. También puedes usar **Ajustes → Buscar actualizaciones**.
+2. Si existe una versión nueva, revisa las novedades y pulsa **Instalar actualización**.
+3. Confirma la instalación en Android. Si falta el permiso para instalar desde LinkNova, la aplicación se cierra.
 
 ---
 
 ## 🔐 Seguridad
 
-### Verificación de Integridad
+### Verificación de integridad
 
-Cada release incluye un archivo `.sha256` para verificar la integridad del APK:
+Cada publicación incluye un archivo `.sha256` para verificar la integridad del APK:
 
 ```bash
 # En Windows (PowerShell)
@@ -95,11 +94,11 @@ Get-FileHash LinkNova-universal-v{VERSION}.apk -Algorithm SHA256
 sha256sum LinkNova-universal-v{VERSION}.apk
 ```
 
-Reemplaza `{VERSION}` con la versión descargada (ejemplo: 1.0.0).
+Sustituye `{VERSION}` por la versión descargada (por ejemplo, 1.0.4).
 
-Compara el hash con el contenido del archivo `.sha256` adjunto al release.
+Compara la suma con el contenido del archivo `.sha256` adjunto a la publicación.
 
-### APK Firmado
+### APK firmado
 
 Todos los APKs están firmados digitalmente. Android verificará la firma antes de instalar:
 - Primera instalación: acepta la firma
@@ -109,29 +108,29 @@ Todos los APKs están firmados digitalmente. Android verificará la firma antes 
 
 ---
 
-## 📋 Changelog
+## 📋 Historial de cambios
 
-### Ver Notas de Versión
+### Ver notas de versión
 
-Cada release incluye notas detalladas de cambios:
-- [Ver Changelog Completo](https://github.com/LinkNovaApp/linknova-releases/releases)
+Cada publicación incluye notas de sus cambios:
+- [Ver el historial de publicaciones](https://github.com/LinkNovaApp/linknova-releases/releases)
 
 La app muestra las notas de la versión antes de descargar la actualización.
 
 ---
 
-## 🐛 Reportar Problemas
+## 🐛 Comunicar problemas
 
-¿Encontraste un bug o tienes una sugerencia?
+¿Encontraste un fallo o tienes una sugerencia?
 
-1. Ve a [Issues](https://github.com/LinkNovaApp/linknova-releases/issues)
+1. Ve a [incidencias](https://github.com/LinkNovaApp/linknova-releases/issues)
 2. Busca si ya existe un reporte similar
-3. Si no existe, crea un nuevo issue con:
+3. Si no existe, crea una incidencia con:
    - Versión de LinkNova
    - Versión de Android
    - Descripción del problema
    - Pasos para reproducirlo
-   - Screenshots (opcional)
+   - Capturas de pantalla (opcional)
 
 **Los tiempos de respuesta dependen de la disponibilidad del mantenedor, sin perjuicio de los plazos legalmente exigibles.**
 
@@ -147,11 +146,11 @@ La gratuidad de la aplicación no implica la prestación gratuita de servicios p
 
 ### ¿Es seguro?
 
-Los APK oficiales están firmados digitalmente, incluyen un checksum SHA-256 verificable y se distribuyen a través del canal oficial del proyecto. Estas medidas ayudan a verificar la autenticidad e integridad de las versiones oficiales, pero no garantizan la ausencia de vulnerabilidades ni la seguridad de los recursos externos.
+Los APK oficiales están firmados digitalmente, incluyen una suma SHA-256 verificable y se distribuyen a través del canal oficial del proyecto. Estas medidas ayudan a verificar la autenticidad e integridad de las versiones oficiales, pero no garantizan la ausencia de vulnerabilidades ni la seguridad de los recursos externos.
 
-### ¿Necesita permisos root?
+### ¿Necesita acceso de administrador?
 
-No requiere acceso root. Los permisos necesarios dependen de las funciones utilizadas y de la versión de Android.
+No requiere acceso de administrador. Los permisos necesarios dependen de las funciones utilizadas y de la versión de Android.
 
 ### ¿Funciona sin internet?
 
@@ -175,7 +174,7 @@ Los códigos se obtienen de fuentes independientes de LinkNova. El usuario debe 
 - Códigos guardados: SQLite local
 - Preferencias: SharedPreferences
 - La aplicación no incorpora telemetría de uso ni seguimiento según el diseño descrito. Las conexiones necesarias para cargar códigos, abrir enlaces o comprobar actualizaciones pueden implicar el tratamiento de datos técnicos por los servicios participantes.
-- Sin cuentas ni login
+- Sin cuentas ni inicio de sesión
 
 ### ¿Puedo usar en múltiples dispositivos?
 
@@ -185,25 +184,25 @@ Sí, instala la app en cada dispositivo. Los datos NO se sincronizan automática
 
 ## 📱 Compatibilidad
 
-### Dispositivos Soportados
+### Dispositivos compatibles
 
 ✅ **Teléfonos Android**
-- Android 5.0 (API 21) hasta Android 14+
-- Mínimo 1GB RAM recomendado
-- Pantallas desde 4.5" hasta tablets
+- Android 7.0 (nivel de API 24) o posterior
+- Se recomienda al menos 1 GB de memoria
+- Pantallas de teléfonos y tabletas
 
-✅ **Android TV / TV Boxes**
-- Android TV 5.0+
-- Navegación completa con control remoto
+✅ **Android TV y dispositivos de televisión Android**
+- Android 7.0 o posterior
+- Navegación completa con mando a distancia
 - Optimizado para pantallas grandes
 - Soporte 1080p y 4K
 
-✅ **Tablets Android**
+✅ **Tabletas Android**
 - Interfaz adaptativa
-- Modo landscape/portrait
+- Admite orientación horizontal y vertical
 - Optimizado para 7"-12"
 
-❌ **NO Soportados**
+❌ **Dispositivos incompatibles**
 - iOS / iPadOS
 
 ### Aplicaciones Externas
@@ -215,18 +214,18 @@ Los enlaces contenidos en los códigos pueden abrirse con aplicaciones externas 
 ## 📊 Estadísticas
 
 - **Primera versión:** Diciembre 2026
-- **Última actualización:** Ver [Releases](https://github.com/LinkNovaApp/linknova-releases/releases/latest)
-- **Tamaño APK:** ~50-60 MB
-- **Idiomas:** Español, English
-- **Descargas:** Ver badge arriba
+- **Última actualización:** Ver [publicaciones](https://github.com/LinkNovaApp/linknova-releases/releases/latest)
+- **Tamaño APK:** entre 17 y 53 MB, según la arquitectura
+- **Idiomas:** Español e inglés
+- **Descargas:** Ver el indicador superior
 
 ---
 
-## 🔗 Enlaces Útiles
+## 🔗 Enlaces útiles
 
-- **Descargas:** [Releases](https://github.com/LinkNovaApp/linknova-releases/releases)
-- **Reportar Bugs:** [Issues](https://github.com/LinkNovaApp/linknova-releases/issues)
-- **Última Versión:** [Latest Release](https://github.com/LinkNovaApp/linknova-releases/releases/latest)
+- **Descargas:** [Publicaciones](https://github.com/LinkNovaApp/linknova-releases/releases)
+- **Comunicar fallos:** [Incidencias](https://github.com/LinkNovaApp/linknova-releases/issues)
+- **Última versión:** [Descarga más reciente](https://github.com/LinkNovaApp/linknova-releases/releases/latest)
 
 ---
 
@@ -234,7 +233,7 @@ Los enlaces contenidos en los códigos pueden abrirse con aplicaciones externas 
 
 LinkNova es **software privativo**. El código fuente no está disponible públicamente.
 
-Este repositorio contiene únicamente las releases (binarios) para distribución pública.
+Este repositorio contiene las publicaciones y los archivos para su distribución pública.
 
 **Términos de Uso:**
 
@@ -248,7 +247,7 @@ La aplicación se distribuye bajo licencia propietaria restrictiva. Ver [LICENSE
 **Uso permitido:**
 - ✅ Uso personal gratuito conforme a la licencia aplicable.
 - ✅ Instalación en múltiples dispositivos propios.
-- ✅ Reporte de bugs y sugerencias.
+- ✅ Comunicación de fallos y sugerencias.
 - ✅ Ejercicio de los derechos irrenunciables reconocidos por la legislación.
 
 Los componentes de terceros están sujetos a sus respectivas licencias. La licencia propietaria no elimina los derechos reconocidos por dichas licencias ni por normas imperativas.
@@ -290,7 +289,7 @@ Las personas o entidades podrán comunicar posibles infracciones mediante los [c
 - Identificación de los derechos afectados y acreditación razonable de la legitimación, cuando proceda.
 - Datos de contacto e información necesaria para evaluar la solicitud, respetando las excepciones legales.
 
-No publiques datos personales sensibles, credenciales ni documentación confidencial en Issues. Podrá solicitarse un canal de comunicación adecuado para entregarlos cuando sea necesario.
+No publiques datos personales sensibles, credenciales ni documentación confidencial en las incidencias públicas. Podrá solicitarse un canal de comunicación adecuado para entregarlos cuando sea necesario.
 
 Se tramitarán las notificaciones y se actuará con la diligencia exigida por la normativa aplicable. La recepción de una notificación no implica por sí sola el reconocimiento de una infracción, responsabilidad ni aceptación de un encargo profesional.
 
@@ -343,6 +342,6 @@ Consulta la [licencia completa](LICENSE). Ninguna disposición de este README su
 
 <p align="center">
   <a href="https://github.com/LinkNovaApp/linknova-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge" alt="Download">
+    <img src="https://img.shields.io/badge/Descargar-Última%20versión-blue?style=for-the-badge" alt="Descargar">
   </a>
 </p>
