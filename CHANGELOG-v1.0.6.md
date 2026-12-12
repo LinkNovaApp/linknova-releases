@@ -1,14 +1,10 @@
 # LinkNova 1.0.6
 
-## Mejoras
+## Novedades
 
-- Inicio aparece antes de consultar las actualizaciones. Si falla la consulta sin haberse confirmado una versión nueva, la app sigue disponible y vuelve a intentarlo después.
-- Las actualizaciones obligatorias detectadas conservan su aviso durante nuevas consultas y permiten reintentar la descarga o instalación.
-- Las descargas muestran progreso, continúan cuando la conexión es lenta y pueden reanudarse tras una interrupción.
-- Android 7 y 7.1 utilizan el instalador del sistema sin solicitar un permiso individual que no existe en esas versiones.
-- La búsqueda manual de actualizaciones, la versión instalada y las notas siguen disponibles al final de Ajustes.
-- Las listas permiten consultar manualmente el contenido sin esperar el intervalo de actualización automática y muestran si hubo cambios.
-- Las notas de una actualización obligatoria pueden recorrerse con el mando del televisor.
-- La pantalla de actualización permanece visible al comprobar permisos y permite recuperarse si se revocan.
-- LinkNova omite publicaciones incompletas y comprueba la identidad y firma del APK antes de abrir el instalador.
-- Las listas detectan cambios de contenido aunque el servidor conserve la misma fecha.
+- Consulta automática de actualizaciones en segundo plano desde Inicio y búsqueda manual al final de Ajustes.
+- Descargas con progreso, reanudación tras una interrupción y verificación de integridad y firma antes de instalar.
+- Instalación mediante el sistema de Android desde la versión 7.0. Las notas de actualización se pueden recorrer con el mando.
+- Actualización manual de listas y aviso cuando cambia su contenido.
+
+Descargas disponibles para ARMv7, ARM64 y x86_64, además de la variante universal. Cada APK tiene su archivo SHA-256.
