@@ -19,6 +19,17 @@ Estos códigos pueden contener referencias a páginas web, documentos, recursos 
 
 **[⬇️ Descargar la última versión de LinkNova](https://github.com/LinkNovaApp/linknova-releases/releases/latest)**
 
+La [publicación de LinkNova 1.0.6](https://github.com/LinkNovaApp/linknova-releases/releases/tag/v1.0.6) incluye cuatro paquetes y su archivo `.sha256` correspondiente:
+
+| Variante | Uso |
+| --- | --- |
+| Universal | Primera instalación si no sabes qué arquitectura usa tu dispositivo |
+| ARMv7 (`armeabi-v7a`) | Android ARM de 32 bits |
+| ARM64 (`arm64-v8a`) | Android ARM de 64 bits |
+| x86_64 | Android x86 de 64 bits |
+
+Si actualizas manualmente, elige la misma variante que tienes instalada. Consulta las [novedades de la 1.0.6](CHANGELOG-v1.0.6.md).
+
 **Requisitos:**
 - Android 7.0 (nivel de API 24) o superior
 - 60 MB de espacio libre
@@ -76,7 +87,7 @@ Estos códigos pueden contener referencias a páginas web, documentos, recursos 
 
 1. LinkNova consulta las versiones al abrirse. También puedes usar **Ajustes → Buscar actualizaciones**.
 2. Si existe una versión nueva, revisa las novedades y pulsa **Instalar actualización**.
-3. Confirma la instalación en Android. Si falta el permiso para instalar desde LinkNova, la aplicación se cierra.
+3. Confirma la instalación en Android. Desde Android 8, el sistema puede pedir permiso para instalar desde LinkNova y la app permite volver a intentarlo. Android 7 y 7.1 usan el ajuste global del dispositivo y el instalador del sistema.
 
 ---
 
