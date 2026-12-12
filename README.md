@@ -1,11 +1,6 @@
 # LinkNova - Lector de Códigos MyLinkPaste
 
-<p align="center">
-  <img src="https://img.shields.io/github/v/release/LinkNovaApp/linknova-releases?label=Versión" alt="Versión publicada">
-  <img src="https://img.shields.io/github/downloads/LinkNovaApp/linknova-releases/total?label=Descargas" alt="Descargas">
-  <img src="https://img.shields.io/badge/Android-7.0%2B-green" alt="Android 7.0 o posterior">
-  <img src="https://img.shields.io/badge/Licencia-Privada-red" alt="Licencia">
-</p>
+[Versión publicada](https://github.com/LinkNovaApp/linknova-releases/releases/latest) · [Descargas](https://github.com/LinkNovaApp/linknova-releases/releases) · [Android 7.0 o posterior](#requisitos) · [Licencia](LICENSE)
 
 LinkNova es una aplicación de propósito general para Android y Android TV destinada a la lectura, interpretación, organización y gestión de códigos MyLinkPaste generados por terceros independientes.
 
@@ -30,7 +25,8 @@ La [publicación de LinkNova 1.0.6](https://github.com/LinkNovaApp/linknova-rele
 
 Si actualizas manualmente, elige la misma variante que tienes instalada. Consulta las [novedades de la 1.0.6](CHANGELOG-v1.0.6.md).
 
-**Requisitos:**
+### Requisitos
+
 - Android 7.0 (nivel de API 24) o superior
 - 60 MB de espacio libre
 - Conexión a internet
@@ -351,8 +347,4 @@ Consulta la [licencia completa](LICENSE). Ninguna disposición de este README su
   <b>Hecho con ❤️ para la comunidad Android</b>
 </p>
 
-<p align="center">
-  <a href="https://github.com/LinkNovaApp/linknova-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Descargar-Última%20versión-blue?style=for-the-badge" alt="Descargar">
-  </a>
-</p>
+[Descargar la última versión](https://github.com/LinkNovaApp/linknova-releases/releases/latest)
